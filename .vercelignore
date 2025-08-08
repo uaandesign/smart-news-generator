@@ -1,0 +1,41 @@
+node_modules
+build
+dist
+.git
+.trae
+.log
+
+# Debug and development files
+figma-debug-data.json
+parse-figma-design.js
+figma-perfect-restore.cjs
+test-*.js
+*.test.js
+*.spec.js
+
+# Documentation
+*.md
+README.md
+FIGMA_*.md
+
+# Development tools
+.vscode
+.idea
+*.log
+*.tmp
+*.temp
+
+# Environment files
+.env.local
+.env.development
+.env.test
+
+# Cache directories
+.cache
+.parcel-cache
+.next
+.nuxt
+
+# OS generated files
+.DS_Store
+Thumbs.db
